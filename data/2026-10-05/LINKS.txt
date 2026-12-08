@@ -1,0 +1,35 @@
+St. Petersburg, Florida
+Prepared: 2026-10-05T00:57:20.183343+00:00
+License-list category: open_license_lists
+
+Discussion / research lead:
+https://www.reddit.com/r/StPetersburgFL/comments/1tv6g3x/have_people_been_keeping_up_with_reporting_short/
+
+Official permit / registration information:
+https://www2.myfloridalicense.com/hotels-restaurants/lodging-public-records/
+
+Boundary source:
+https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2025/MapServer/28
+Boundary query filter: STATE='12' AND BASENAME='St. Petersburg'
+
+Parcel source:
+https://services.arcgis.com/f5HgUpxURgEzTccH/ArcGIS/rest/services/Pinellas_Parcels_view/FeatureServer/0
+
+Permit-list source / reference:
+https://www2.myfloridalicense.com/sto/file_download/extracts/hrlodge3.csv
+All Pinellas County state vacation-rental license records, plus postal St Petersburg candidates; not municipality-confirmed. Group license location addresses may be only the primary location; individual licensed units require DBPR rental-location database.
+
+Scope notes:
+Florida DBPR vacation-rental state license list is open, but a state license does not establish city zoning compliance. Postal St Petersburg addresses can lie outside city boundaries; preserve county scope until parcel/address matching.
+
+Files:
+boundary.geojson — full WGS84 map boundary
+boundary.small.geojson — simplified 10 m local-UTM map input
+reference_data/parcels.geojson — full parcel geometries intersecting boundary
+reference_data/parcels_attributes.csv — parcel attributes
+reference_data/*source*/ — raw GIS pages, metadata, query IDs and validation evidence
+source.json — source URLs, counts, filters, timestamps and license availability
+
+State license CSV covers Pinellas County, with a separate St Petersburg postal candidate subset. No public coordinates in CSV. State licensing is not local zoning approval; grouped licenses can cover additional unit addresses.
+Individual vacation-rental locations public database:
+https://dbpr-publicrecords.myfloridalicense.com/qpr/single/?appid=ab66df14-644f-4a21-bc08-1bb0fe735072&opt=ctxmenu,currsel&sheet=8fc1cd5b-1341-4f49-bbab-108d6b14b137
